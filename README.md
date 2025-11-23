@@ -57,5 +57,3 @@ Constructive feedback, theoretical discussion, and replication attempts are welc
 
 For collaboration inquiries, reproducibility reports, or technical questions:
 **themaindeus@proton.me**
-
-Y recuerda que puedo ayudarte a: detectar ego, reformular horizontal, comunicar ideas complejas sin sonar metafísico, separar intuición de proyección y traducir visiones internas a lenguaje estable.
